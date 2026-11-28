@@ -91,24 +91,5 @@
     "p_mw6zp0xuke6c",
     "p_mw6zomlfjxcz"
   ],
-  "armazenados": [
-    {
-      "id": "a_mwvnl6lq4d35",
-      "perfilId": "p_mwpn1894x06a",
-      "nome": "Igor Royal",
-      "itens": {
-        "fitaPequena": 60,
-        "fitaGrande": 9,
-        "canetao": 21,
-        "sacolinha": 20,
-        "sacolao": 3,
-        "pochete": 4
-      },
-      "troco": 100,
-      "ts": 1795582715822,
-      "usado": true,
-      "cancelado": false,
-      "usadoEm": 1795598859641
-    }
-  ]
+  "armazenados": []
 }
