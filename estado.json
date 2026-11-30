@@ -91,5 +91,22 @@
     "p_mw6zp0xuke6c",
     "p_mw6zomlfjxcz"
   ],
-  "armazenados": []
+  "armazenados": [
+    {
+      "id": "a_mx2p3amodltb",
+      "perfilId": "p_mw6ygkbn7dos",
+      "nome": "Quiel",
+      "itens": {
+        "fitaPequena": 9012,
+        "fitaGrande": 0,
+        "canetao": 30,
+        "sacolinha": 35,
+        "sacolao": 10,
+        "pochete": 4
+      },
+      "troco": 100,
+      "ts": 1796008503696,
+      "usado": false
+    }
+  ]
 }
