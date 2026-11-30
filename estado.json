@@ -97,15 +97,15 @@
       "perfilId": "p_mw6ygkbn7dos",
       "nome": "Quiel",
       "itens": {
-        "fitaPequena": 9012,
-        "fitaGrande": 0,
+        "fitaPequena": 90,
+        "fitaGrande": 12,
         "canetao": 30,
         "sacolinha": 35,
         "sacolao": 10,
         "pochete": 4
       },
       "troco": 100,
-      "ts": 1796008503696,
+      "ts": 1796008606215,
       "usado": false,
       "cancelado": false
     }
