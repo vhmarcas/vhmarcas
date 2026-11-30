@@ -124,8 +124,9 @@
       },
       "troco": 100,
       "ts": 1796010536193,
-      "usado": false,
-      "cancelado": false
+      "usado": true,
+      "cancelado": false,
+      "usadoEm": 1796033516459
     },
     {
       "id": "a_mx2p3amodltb",
