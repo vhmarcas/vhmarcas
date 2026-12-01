@@ -142,8 +142,9 @@
       },
       "troco": 100,
       "ts": 1796096405953,
-      "usado": false,
-      "cancelado": false
+      "usado": true,
+      "cancelado": false,
+      "usadoEm": 1796117372006
     },
     {
       "id": "a_mx2s5iruj1wp",
