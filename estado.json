@@ -106,8 +106,9 @@
       },
       "troco": 100,
       "ts": 1796097969011,
-      "usado": false,
-      "cancelado": false
+      "usado": true,
+      "cancelado": false,
+      "usadoEm": 1796115540018
     },
     {
       "id": "a_mx461pi7vbuj",
