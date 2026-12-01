@@ -123,8 +123,9 @@
       },
       "troco": 100,
       "ts": 1796097449311,
-      "usado": false,
-      "cancelado": false
+      "usado": true,
+      "cancelado": false,
+      "usadoEm": 1796109332088
     },
     {
       "id": "a_mx45fcg18zuj",
