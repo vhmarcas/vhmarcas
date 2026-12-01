@@ -5,10 +5,10 @@
     "nome_funcionario": "Felipe",
     "perfil_id": "p_mw6zofjdg9ih",
     "resumo": {
-      "vendas": 475,
-      "comissao": 105.5,
-      "patrao": 469.5,
-      "qtd": 46,
+      "vendas": 465,
+      "comissao": 102.5,
+      "patrao": 462.5,
+      "qtd": 45,
       "troco": 100,
       "prod": [
         {
@@ -30,17 +30,13 @@
         {
           "n": "Sacolão",
           "q": 2
-        },
-        {
-          "n": "Pochete antifurto",
-          "q": 1
         }
       ]
     },
-    "imagem_url": "https://raw.githubusercontent.com/vhmarcas/vhmarcas/main/comprovantes/comprovante-reg_1796109332088_261-1796109332190.jpg",
-    "caminho_imagem": "comprovantes/comprovante-reg_1796109332088_261-1796109332190.jpg",
-    "hash": "2038713984",
-    "atualizadoEm": 1796109335499
+    "imagem_url": "https://raw.githubusercontent.com/vhmarcas/vhmarcas/main/comprovantes/comprovante-reg_1796109332088_261-1796109369699.jpg",
+    "caminho_imagem": "comprovantes/comprovante-reg_1796109332088_261-1796109369699.jpg",
+    "hash": "-1097867203",
+    "atualizadoEm": 1796109371086
   },
   {
     "id": "reg_1796033516459_21",
