@@ -109,60 +109,6 @@
       "usado": true,
       "cancelado": false,
       "usadoEm": 1796202899140
-    },
-    {
-      "id": "a_mx46cuibpb3m",
-      "perfilId": "p_mw6zpkj1cufy",
-      "nome": "Dreyson",
-      "itens": {
-        "fitaPequena": 90,
-        "fitaGrande": 12,
-        "canetao": 15,
-        "sacolinha": 20,
-        "sacolao": 7,
-        "pochete": 10
-      },
-      "troco": 100,
-      "ts": 1796097969011,
-      "usado": true,
-      "cancelado": false,
-      "usadoEm": 1796115540018
-    },
-    {
-      "id": "a_mx461pi7vbuj",
-      "perfilId": "p_mw6zofjdg9ih",
-      "nome": "Felipe",
-      "itens": {
-        "fitaPequena": 60,
-        "fitaGrande": 10,
-        "canetao": 15,
-        "sacolinha": 20,
-        "sacolao": 6,
-        "pochete": 5
-      },
-      "troco": 100,
-      "ts": 1796097449311,
-      "usado": true,
-      "cancelado": false,
-      "usadoEm": 1796109369611
-    },
-    {
-      "id": "a_mx45fcg18zuj",
-      "perfilId": "p_mw6ygkbn7dos",
-      "nome": "Quiel",
-      "itens": {
-        "fitaPequena": 90,
-        "fitaGrande": 12,
-        "canetao": 30,
-        "sacolinha": 30,
-        "sacolao": 10,
-        "pochete": 8
-      },
-      "troco": 100,
-      "ts": 1796096405953,
-      "usado": true,
-      "cancelado": false,
-      "usadoEm": 1796117372006
     }
   ]
 }
