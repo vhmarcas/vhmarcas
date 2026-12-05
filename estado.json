@@ -108,24 +108,6 @@
       "ts": 1796440439162,
       "usado": false,
       "cancelado": false
-    },
-    {
-      "id": "a_mx5lcej4ktox",
-      "perfilId": "p_mw6ygkbn7dos",
-      "nome": "Quiel",
-      "itens": {
-        "fitaPequena": 90,
-        "fitaGrande": 12,
-        "canetao": 30,
-        "sacolinha": 37,
-        "sacolao": 10,
-        "pochete": 8
-      },
-      "troco": 200,
-      "ts": 1796183608720,
-      "usado": true,
-      "cancelado": false,
-      "usadoEm": 1796202899140
     }
   ]
 }
