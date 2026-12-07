@@ -106,8 +106,9 @@
       },
       "troco": 200,
       "ts": 1796616958565,
-      "usado": false,
-      "cancelado": false
+      "usado": true,
+      "cancelado": false,
+      "usadoEm": 1796628583179
     },
     {
       "id": "a_mx9u96626ehj",
