@@ -106,8 +106,9 @@
       },
       "troco": 200,
       "ts": 1796706968310,
-      "usado": false,
-      "cancelado": false
+      "usado": true,
+      "cancelado": false,
+      "usadoEm": 1796723469386
     },
     {
       "id": "a_mxcrcletyh93",
