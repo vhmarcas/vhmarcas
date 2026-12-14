@@ -91,42 +91,5 @@
     "p_mw6zp0xuke6c",
     "p_mw6zomlfjxcz"
   ],
-  "armazenados": [
-    {
-      "id": "a_mxh31dckd99j",
-      "perfilId": "p_mw6zofjdg9ih",
-      "nome": "Felipe",
-      "itens": {
-        "fitaPequena": 50,
-        "fitaGrande": 10,
-        "canetao": 15,
-        "sacolinha": 14,
-        "sacolao": 5,
-        "pochete": 5
-      },
-      "troco": 200,
-      "ts": 1796878454996,
-      "usado": true,
-      "usadoEm": 1796896762639,
-      "cancelado": false
-    },
-    {
-      "id": "a_mxe8xtdif4ac",
-      "perfilId": "p_mw6zofjdg9ih",
-      "nome": "Felipe",
-      "itens": {
-        "fitaPequena": 90,
-        "fitaGrande": 15,
-        "canetao": 20,
-        "sacolinha": 27,
-        "sacolao": 10,
-        "pochete": 10
-      },
-      "troco": 200,
-      "ts": 1796706968310,
-      "usado": true,
-      "cancelado": false,
-      "usadoEm": 1796723469386
-    }
-  ]
+  "armazenados": []
 }
