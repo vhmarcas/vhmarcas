@@ -106,7 +106,8 @@
       },
       "troco": 100,
       "ts": 1797825513926,
-      "usado": false
+      "usado": false,
+      "cancelado": false
     },
     {
       "id": "a_mxwqq29ov08c",
@@ -139,23 +140,6 @@
       },
       "troco": 100,
       "ts": 1797824993773,
-      "usado": false,
-      "cancelado": false
-    },
-    {
-      "id": "a_mxshlf5m7xje",
-      "perfilId": "p_mw6ygkbn7dos",
-      "nome": "Quiel",
-      "itens": {
-        "fitaPequena": 80,
-        "fitaGrande": 12,
-        "canetao": 30,
-        "sacolinha": 34,
-        "sacolao": 8,
-        "pochete": 9
-      },
-      "troco": 150,
-      "ts": 1797568033018,
       "usado": false,
       "cancelado": false
     }
