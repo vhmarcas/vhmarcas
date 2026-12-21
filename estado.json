@@ -142,8 +142,9 @@
       },
       "troco": 100,
       "ts": 1797824993773,
-      "usado": false,
-      "cancelado": false
+      "usado": true,
+      "cancelado": false,
+      "usadoEm": 1797846422310
     }
   ]
 }
