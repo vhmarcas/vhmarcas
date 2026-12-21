@@ -93,6 +93,22 @@
   ],
   "armazenados": [
     {
+      "id": "a_mxwqq29ov08c",
+      "perfilId": "p_mw6zofjdg9ih",
+      "nome": "Felipe",
+      "itens": {
+        "fitaPequena": 90,
+        "fitaGrande": 13,
+        "canetao": 15,
+        "sacolinha": 26,
+        "sacolao": 8,
+        "pochete": 3
+      },
+      "troco": 100,
+      "ts": 1797825230844,
+      "usado": false
+    },
+    {
       "id": "a_mxwqkzcdwo4y",
       "perfilId": "p_mw6ygkbn7dos",
       "nome": "Quiel",
