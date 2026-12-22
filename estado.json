@@ -93,6 +93,22 @@
   ],
   "armazenados": [
     {
+      "id": "a_mxy7wfbxe02b",
+      "perfilId": "p_mwu7xpbc1ibk",
+      "nome": "Lucas Carneiro",
+      "itens": {
+        "fitaPequena": 110,
+        "fitaGrande": 12,
+        "canetao": 30,
+        "sacolinha": 26,
+        "sacolao": 10,
+        "pochete": 5
+      },
+      "troco": 100,
+      "ts": 1797914547357,
+      "usado": false
+    },
+    {
       "id": "a_mxy64qlonbf8",
       "perfilId": "p_mw6ygkbn7dos",
       "nome": "Quiel",
