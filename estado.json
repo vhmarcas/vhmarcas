@@ -124,8 +124,9 @@
       },
       "troco": 100,
       "ts": 1797914547357,
-      "usado": false,
-      "cancelado": false
+      "usado": true,
+      "cancelado": false,
+      "usadoEm": 1797934286040
     },
     {
       "id": "a_mxy64qlonbf8",
