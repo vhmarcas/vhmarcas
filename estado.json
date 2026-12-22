@@ -141,8 +141,9 @@
       },
       "troco": 100,
       "ts": 1797911575981,
-      "usado": false,
-      "cancelado": false
+      "usado": true,
+      "cancelado": false,
+      "usadoEm": 1797932725461
     },
     {
       "id": "a_mxwqw4p1ra04",
