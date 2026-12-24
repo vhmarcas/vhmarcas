@@ -6,5 +6,33 @@
     "tipo": "texto",
     "texto": "Oi, Victor! Eu sou o **Ajudante** do VH Marcas. Eu sei tudo do site e dos free lancers (cálculos, produtos, armazenador) e acompanho as mudanças enquanto o app está aberto.\n\nPosso responder sobre os números, mostrar o que cada free lancer fez, adicionar ou mexer em perfis (sempre perguntando, simulando e pedindo sua confirmação) e anotar pedidos para o **Gabriel** — que é quem atualiza o site. Eu não mexo no código.\n\nEsta conversa fica guardada no GitHub: você pode continuar de qualquer celular. Pode me mandar texto, áudio, foto ou vídeo. Para apagar a conversa, é só pedir.",
     "v": 1
+  },
+  {
+    "id": "m_my1nbg65fero4",
+    "ts": 1798121841053,
+    "de": "victor",
+    "tipo": "texto",
+    "texto": "Quero que calcule o lucro do patrao",
+    "v": 1
+  },
+  {
+    "id": "m_my1nbgeuxecd2",
+    "ts": 1798121841366,
+    "de": "agente",
+    "tipo": "texto",
+    "texto": "Não entendi bem esse pedido. No modo guiado eu consigo:\n• responder sobre o dia, a semana e o mês\n• mostrar quem guardou produtos\n• adicionar, renomear ou excluir um perfil\n• cancelar armazenamentos de um perfil\n• anotar um pedido para o Gabriel\n\nPara conversar livremente, ligue a IA local em 🧠 (se o aparelho aguentar).\n\nSe for algo para **mudar no site**, eu posso anotar como pedido para o Gabriel.",
+    "v": 1,
+    "card": {
+      "titulo": "Quer que eu anote para o Gabriel?",
+      "extra": [
+        {
+          "t": "📝 Anotar para o Gabriel",
+          "a": "pedir-gabriel",
+          "v": "Quero que calcule o lucro do patrao"
+        }
+      ],
+      "estado": "confirmado",
+      "wiz": false
+    }
   }
 ]
