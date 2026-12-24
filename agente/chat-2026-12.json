@@ -78,5 +78,21 @@
       "estado": "confirmado",
       "wiz": false
     }
+  },
+  {
+    "id": "m_my1ne8x93kncw",
+    "ts": 1798121971629,
+    "de": "victor",
+    "tipo": "texto",
+    "texto": "Meus free lancers",
+    "v": 1
+  },
+  {
+    "id": "m_my1ne94vv9x1i",
+    "ts": 1798121971903,
+    "de": "agente",
+    "tipo": "texto",
+    "texto": "**10 free lancer(s)**\n• **Diogo** — sem foto, 30 dias: 0 cálculos, R$ 0,00 em vendas, comissão R$ 0,00\n• **Dreyson** — com foto, 30 dias: 2 cálculos, R$ 1.260,00 em vendas, comissão R$ 275,00\n• **Felipe** — com foto, 30 dias: 9 cálculos, R$ 6.875,00 em vendas, comissão R$ 1.535,50\n• **Fernanda** — com foto, 30 dias: 0 cálculos, R$ 0,00 em vendas, comissão R$ 0,00\n• **Igor Royal** — com foto, 30 dias: 1 cálculos, R$ 665,00 em vendas, comissão R$ 185,50\n• **Jhony** — sem foto, 30 dias: 0 cálculos, R$ 0,00 em vendas, comissão R$ 0,00\n• **Lucas Carneiro** — sem foto, 30 dias: 3 cálculos, R$ 2.840,00 em vendas, comissão R$ 620,00\n• **Maicon** — sem foto, 30 dias: 0 cálculos, R$ 0,00 em vendas, comissão R$ 0,00\n• **Pedro** — com foto, 30 dias: 0 cálculos, R$ 0,00 em vendas, comissão R$ 0,00\n• **Quiel** — com foto, 30 dias: 7 cálculos, R$ 7.495,00 em vendas, comissão R$ 1.727,50\n\nPergunte por um nome (ex.: “quanto o Quiel fez?”) para ver tudo dele.",
+    "v": 1
   }
 ]
