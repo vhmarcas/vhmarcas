@@ -110,8 +110,9 @@
       },
       "troco": 100,
       "ts": 1798433022827,
-      "usado": false,
-      "cancelado": false
+      "usado": true,
+      "cancelado": false,
+      "usadoEm": 1798450173420
     },
     {
       "id": "a_my6qachrnv5r",
