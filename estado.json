@@ -93,8 +93,9 @@
       },
       "troco": 100,
       "ts": 1798434473418,
-      "usado": false,
-      "cancelado": false
+      "usado": true,
+      "cancelado": false,
+      "usadoEm": 1798450621566
     },
     {
       "id": "a_my6sl5kbbil3",
