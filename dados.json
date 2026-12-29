@@ -1,5 +1,48 @@
 [
   {
+    "id": "reg_1798536921625_930",
+    "data": "29/12",
+    "nome_funcionario": "Quiel",
+    "perfil_id": "p_mw6ygkbn7dos",
+    "resumo": {
+      "vendas": 525,
+      "comissao": 113.5,
+      "patrao": 611.5,
+      "qtd": 52,
+      "troco": 200,
+      "prod": [
+        {
+          "n": "Fita pequena",
+          "q": 30
+        },
+        {
+          "n": "Fita grande",
+          "q": 1
+        },
+        {
+          "n": "Canetão",
+          "q": 6
+        },
+        {
+          "n": "Sacolinha",
+          "q": 13
+        },
+        {
+          "n": "Sacolão",
+          "q": 1
+        },
+        {
+          "n": "Pochete antifurto",
+          "q": 1
+        }
+      ]
+    },
+    "imagem_url": "https://raw.githubusercontent.com/vhmarcas/vhmarcas/main/comprovantes/comprovante-reg_1798536921625_930-1798536921724.jpg",
+    "caminho_imagem": "comprovantes/comprovante-reg_1798536921625_930-1798536921724.jpg",
+    "hash": "218728885",
+    "atualizadoEm": 1798536925689
+  },
+  {
     "id": "reg_1798450621566_519",
     "data": "28/12",
     "nome_funcionario": "Dreyson",
