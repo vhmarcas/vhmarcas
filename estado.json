@@ -80,6 +80,22 @@
   ],
   "armazenados": [
     {
+      "id": "a_my85ropy20ko",
+      "perfilId": "p_mw6ygkbn7dos",
+      "nome": "Quiel",
+      "itens": {
+        "fitaPequena": 90,
+        "fitaGrande": 12,
+        "canetao": 30,
+        "sacolinha": 41,
+        "sacolao": 8,
+        "pochete": 7
+      },
+      "troco": 200,
+      "ts": 1798515628774,
+      "usado": false
+    },
+    {
       "id": "a_my6tg8ui6w5y",
       "perfilId": "p_mw6zpkj1cufy",
       "nome": "Dreyson",
